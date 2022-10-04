@@ -11,7 +11,7 @@ Welcome to the OrganiLetter wiki!
 ## Anexo 2
 [Anexo 2 (Matriz de Estimación Storypoints) - Entrega 1 Proyecto.xlsx](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703098/Anexo.2.Matriz.de.Estimacion.Storypoints.-.Entrega.1.Proyecto.xlsx)
 ## Anexo 3
-[Annexo 3 (propuesta del proyecto) - Entrega 1 proyecto.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703396/Annexo.3.propuesta.del.proyecto.-.Entrega.1.proyecto.pdf)
+[Anexo 3 (propuesta del proyecto) - Entrega 1 proyecto.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703396/Annexo.3.propuesta.del.proyecto.-.Entrega.1.proyecto.pdf)
 
 ## Presentacion
 [Proyecto fundamentos.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9709889/Proyecto.fundamentos.pdf)
@@ -24,4 +24,4 @@ Welcome to the OrganiLetter wiki!
 
 # Mockups
 ## [USUARIO](https://app.uizard.io/p/b7abc200)
-## [Planificador](https://app.uizard.io/p/4d108695)
+## [PLANIFICADOR](https://app.uizard.io/p/4d108695)
