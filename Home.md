@@ -20,6 +20,7 @@ Welcome to the OrganiLetter wiki!
 ## Estimacion antigua
 ![Estimación Inicial](https://user-images.githubusercontent.com/29442839/193910396-ee097da9-4a90-4160-b18d-99df442c0861.png)
 
+<img width="956" alt="Screen Shot 2022-10-13 at 13 11 11" src="https://user-images.githubusercontent.com/29442839/195673818-5e8d377b-eda8-47d7-83a8-53b4f20dda0f.png">
 
 
 # Mockups
