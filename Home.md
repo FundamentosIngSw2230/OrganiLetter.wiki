@@ -26,7 +26,7 @@ Welcome to the OrganiLetter wiki!
 ### [PLANIFICADOR](https://app.uizard.io/p/4d108695)
 
 
-# ---------------------------------------------------------------
+# --------------------------------------------------------------
 # Entrega No.2
 
 ## Nueva estimación
