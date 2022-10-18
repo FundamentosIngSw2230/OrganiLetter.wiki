@@ -1,6 +1,7 @@
 Welcome to the OrganiLetter wiki!
 
 # DOCUMENTACIÓN
+# Entrega No.1
 ## Documento Principal
 [01-Planeación y SRS - Asereje.docx](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9708916/01-Planeacion.y.SRS.-.Asereje.docx)
 
@@ -20,13 +21,16 @@ Welcome to the OrganiLetter wiki!
 ## Estimacion antigua
 ![Estimación Inicial](https://user-images.githubusercontent.com/29442839/193910396-ee097da9-4a90-4160-b18d-99df442c0861.png)
 
+## Mockups
+### [USUARIO](https://app.uizard.io/p/b7abc200)
+### [PLANIFICADOR](https://app.uizard.io/p/4d108695)
+
+
+
+# Entrega No.2
+## Diagrama(s) de Clases
 <img width="956" alt="Screen Shot 2022-10-13 at 13 11 11" src="https://user-images.githubusercontent.com/29442839/195673818-5e8d377b-eda8-47d7-83a8-53b4f20dda0f.png">
 
-
-
-
-
-## Diagrama de Clases
 ![WhatsApp Image 2022-10-18 at 13 39 19](https://user-images.githubusercontent.com/29442839/196522852-e3b8c632-cb74-4aca-b3a1-7bef83f715c7.jpeg)
 
 
@@ -39,6 +43,3 @@ Welcome to the OrganiLetter wiki!
 
 
 
-# Mockups
-## [USUARIO](https://app.uizard.io/p/b7abc200)
-## [PLANIFICADOR](https://app.uizard.io/p/4d108695)
