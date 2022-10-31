@@ -29,8 +29,7 @@ Welcome to the OrganiLetter wiki!
 
 
 # --------------------------------------------------------------
-# Entrega No.2
-
+# Estimación ver 2
 ## Nueva estimación
 <img width="720" alt="Screen Shot 2022-10-18 at 14 20 12" src="https://user-images.githubusercontent.com/29442839/196524091-91fa32ec-3041-4c6b-b228-ad62113cdba4.png">
 
