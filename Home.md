@@ -3,14 +3,17 @@ Welcome to the OrganiLetter wiki!
 # DOCUMENTACIÓN
 # Entrega No.1
 ## Documento Principal
-[01-Planeación y SRS - Asereje.docx](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9708916/01-Planeacion.y.SRS.-.Asereje.docx)
+[01-Planeacion.y.SRS.-.Asereje.docx](https://github.com/FundamentosIngSw2230/OrganiLetter/files/9897219/01-Planeacion.y.SRS.-.Asereje.docx)
+
 
 ## ANEXOS
 ### Anexo 1
-[Anexo 1 (Historias de Usuario) - Entrega 1 Proyecto.docx](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703095/Anexo.1.Historias.de.Usuario.-.Entrega.1.Proyecto.docx)
+[Anexo 1 (Historias de Usuario) - Entrega 1 Proyecto.docx](https://github.com/FundamentosIngSw2230/OrganiLetter/files/9897206/Anexo.1.Historias.de.Usuario.-.Entrega.1.Proyecto.docx)
+
 
 ### Anexo 2
-[Anexo 2 (Matriz de Estimación Storypoints) - Entrega 1 Proyecto.xlsx](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703098/Anexo.2.Matriz.de.Estimacion.Storypoints.-.Entrega.1.Proyecto.xlsx)
+[Estimacion Final.xlsx](https://github.com/FundamentosIngSw2230/OrganiLetter/files/9897207/Estimacion.Final.xlsx)
+
 ### Anexo 3
 [Anexo 3 (propuesta del proyecto) - Entrega 1 proyecto.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703396/Annexo.3.propuesta.del.proyecto.-.Entrega.1.proyecto.pdf)
 
