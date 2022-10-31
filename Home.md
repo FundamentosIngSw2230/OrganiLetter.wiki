@@ -15,9 +15,7 @@ Welcome to the OrganiLetter wiki!
 [Estimacion Final.xlsx](https://github.com/FundamentosIngSw2230/OrganiLetter/files/9897207/Estimacion.Final.xlsx)
 
 ### Anexo 3
-[Anexo 3 (propuesta del proyecto) - Entrega 1 proyecto.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9703396/Annexo.3.propuesta.del.proyecto.-.Entrega.1.proyecto.pdf)
-
-
+[Anexo 3 (propuesta del proyecto) - Entrega 1 proyecto.pdf](https://github.com/FundamentosIngSw2230/OrganiLetter/files/9897258/Anexo.3.propuesta.del.proyecto.-.Entrega.1.proyecto.pdf)
 
 ### Presentacion
 [Proyecto fundamentos.pdf](https://github.com/FundamentosIngSw2230/App-Tangamandapio-ASEREJELTDA/files/9709889/Proyecto.fundamentos.pdf)
